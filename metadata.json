@@ -1,0 +1,6 @@
+{
+  "name": "ToolLoop Research API",
+  "description": "Multi-tool research agent API and interactive workbench powered by gpt-5-mini with DuckDuckGo, Wikipedia, ArXiv, and PubMed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
